@@ -10,4 +10,4 @@ export const ABOUT_LINK = 'https://cd95-folio.github.io/';
  * Finché è vuoto la pagina Privacy non mostra la riga di contatto: da compilare prima di pubblicare.
  * Esempio: export const PRIVACY_CONTACT = 'nome@dominio.it';
  */
-export const PRIVACY_CONTACT = '';
+export const PRIVACY_CONTACT = 'daniele.celestino.1995@gmail.com';
