@@ -1,0 +1,270 @@
+/* Mani in Pasta — Brand tokens · generato dal Brand Book. Non modificare a mano: aggiornare il Brand Book e rigenerare. */
+
+:root {
+  /* ===== 1. Palette grezza (non usare nei componenti: usare i ruoli del §2) ===== */
+  --mip-terracotta-50: #FFF4F0;
+  --mip-terracotta-100: #FFE7DC;
+  --mip-terracotta-200: #FFD0BB;
+  --mip-terracotta-300: #F7B397;
+  --mip-terracotta-400: #E69674;
+  --mip-terracotta-500: #D17853;
+  --mip-terracotta-600: #B85D38;
+  --mip-terracotta-700: #9F4926;
+  --mip-terracotta-800: #833719;
+  --mip-terracotta-900: #672911;
+  --mip-terracotta-950: #471A0A;
+  --mip-basilico-50: #EDFCE8;
+  --mip-basilico-100: #E2F3DC;
+  --mip-basilico-200: #D0E4C8;
+  --mip-basilico-300: #B8D1AE;
+  --mip-basilico-400: #9EBB92;
+  --mip-basilico-500: #85A376;
+  --mip-basilico-600: #6D8B5D;
+  --mip-basilico-700: #587448;
+  --mip-basilico-800: #465D37;
+  --mip-basilico-900: #344728;
+  --mip-basilico-950: #222F19;
+  --mip-dorato-50: #FFF6E3;
+  --mip-dorato-100: #FFEBC5;
+  --mip-dorato-200: #FFD991;
+  --mip-dorato-300: #F9C158;
+  --mip-dorato-400: #E5A93B;
+  --mip-dorato-500: #CB8E22;
+  --mip-dorato-600: #AE7517;
+  --mip-dorato-700: #915F18;
+  --mip-dorato-800: #744C1A;
+  --mip-dorato-900: #583919;
+  --mip-dorato-950: #3A2512;
+  --mip-pomodoro-50: #FFF4F3;
+  --mip-pomodoro-100: #FFE5E2;
+  --mip-pomodoro-200: #FECDC7;
+  --mip-pomodoro-300: #F7AEA6;
+  --mip-pomodoro-400: #E98D84;
+  --mip-pomodoro-500: #D86961;
+  --mip-pomodoro-600: #C24742;
+  --mip-pomodoro-700: #A82828;
+  --mip-pomodoro-800: #910F17;
+  --mip-pomodoro-900: #75000B;
+  --mip-pomodoro-950: #540006;
+  --mip-ferro-50: #F2F7FE;
+  --mip-ferro-100: #DFEEFE;
+  --mip-ferro-200: #CADCF1;
+  --mip-ferro-300: #AEC6E2;
+  --mip-ferro-400: #8DADD0;
+  --mip-ferro-500: #6C92BD;
+  --mip-ferro-600: #4E78A7;
+  --mip-ferro-700: #35608F;
+  --mip-ferro-800: #244E7B;
+  --mip-ferro-900: #163D65;
+  --mip-ferro-950: #092A4B;
+  --mip-impasto-50: #F6F4EE;
+  --mip-impasto-75: #EEEBE3;
+  --mip-impasto-100: #E6E2D9;
+  --mip-impasto-200: #CBC3B6;
+  --mip-impasto-300: #B2A796;
+  --mip-impasto-400: #9B8C7A;
+  --mip-impasto-500: #847261;
+  --mip-impasto-600: #6D5A4C;
+  --mip-impasto-700: #644F42;
+  --mip-impasto-800: #5B4538;
+  --mip-impasto-900: #523C30;
+  --mip-impasto-950: #4A3226;
+  --mip-bianco: #FFFFFF;
+  --mip-ing-burro: #FFF3D1;
+  --mip-ing-tuorlo: #F4C430;
+  --mip-ing-olio-evo: #8A8F2E;
+  --mip-ing-malto: #8F5B2E;
+  --mip-ing-cacao: #4B2E22;
+  --mip-ing-sale-marino: #E4E7E8;
+  --mip-ing-mandorla: #D9B98C;
+  --mip-ing-lampone: #B4344D;
+
+  /* ===== 2. Ruoli semantici — tema chiaro ===== */
+  --mip-bg: #F6F4EE;
+  --mip-surface: #FFFFFF;
+  --mip-surface-muted: #EEEBE3;
+  --mip-surface-sunken: #E6E2D9;
+  --mip-border: #CBC3B6;
+  --mip-border-strong: #847261;
+  --mip-text: #4A3226;
+  --mip-text-muted: #644F42;
+  --mip-text-subtle: #6D5A4C;
+  --mip-primary: #B85D38;
+  --mip-primary-hover: #9F4926;
+  --mip-primary-active: #833719;
+  --mip-on-primary: #FFFFFF;
+  --mip-link: #9F4926;
+  --mip-link-hover: #833719;
+  --mip-secondary: #587448;
+  --mip-secondary-hover: #465D37;
+  --mip-on-secondary: #FFFFFF;
+  --mip-accent: #E5A93B;
+  --mip-on-accent: #4A3226;
+  --mip-success: #465D37;
+  --mip-success-bg: #E2F3DC;
+  --mip-success-border: #6D8B5D;
+  --mip-warning: #744C1A;
+  --mip-warning-bg: #FFEBC5;
+  --mip-warning-border: #CB8E22;
+  --mip-error: #A82828;
+  --mip-error-bg: #FFF4F3;
+  --mip-error-border: #C24742;
+  --mip-info: #35608F;
+  --mip-info-bg: #F2F7FE;
+  --mip-info-border: #4E78A7;
+  --mip-focus: #35608F;
+  --mip-highlight: #FFF3D1;
+
+  /* ===== 3. Vetro, scrim, gradienti ===== */
+  --mip-glass: rgb(255 255 255 / 0.80);
+  --mip-glass-strong: rgb(255 255 255 / 0.92);
+  --mip-glass-dark: rgb(74 50 38 / 0.85);
+  --mip-glass-blur: 20px;
+  --mip-scrim: linear-gradient(180deg, rgb(74 50 38 / 0) 0%, rgb(74 50 38 / 0.80) 100%);
+  --mip-grad-forno: linear-gradient(135deg, #4A3226 0%, #833719 58%, #B85D38 100%);
+  --mip-grad-campo: linear-gradient(135deg, #344728 0%, #6D8B5D 100%);
+  --mip-grad-alba: linear-gradient(180deg, #FFFFFF 0%, #FFEBC5 100%);
+  --mip-grad-crosta: linear-gradient(120deg, #B85D38 0%, #E5A93B 100%);
+  --mip-grad-farina: linear-gradient(180deg, #F6F4EE 0%, #E6E2D9 100%);
+
+  /* ===== 4. Tipografia ===== */
+  --mip-font-display: "Lora", Georgia, "Times New Roman", serif;
+  --mip-font-ui: "Work Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mip-text-display: clamp(2.5rem, 1.9rem + 2.6vw, 4rem);
+  --mip-text-h1: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
+  --mip-text-h2: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+  --mip-text-h3: 1.375rem;
+  --mip-text-h4: 1.125rem;
+  --mip-text-body: 1rem;
+  --mip-text-small: 0.875rem;
+  --mip-text-caption: 0.75rem;
+
+  /* ===== 5. Forma, ombre, movimento ===== */
+  --mip-radius-sm: 8px;
+  --mip-radius-md: 12px;
+  --mip-radius-lg: 16px;
+  --mip-radius-xl: 24px;
+  --mip-radius-pill: 9999px;
+  --mip-shadow-1: 0 1px 2px rgb(58 38 28 / 0.08), 0 1px 1px rgb(58 38 28 / 0.04);
+  --mip-shadow-2: 0 4px 12px -2px rgb(58 38 28 / 0.12), 0 2px 4px -2px rgb(58 38 28 / 0.08);
+  --mip-shadow-3: 0 18px 40px -18px rgb(58 38 28 / 0.35);
+  --mip-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --mip-dur-fast: 120ms;
+  --mip-dur-base: 200ms;
+  --mip-dur-slow: 360ms;
+  --mip-dur-hero: 900ms;
+
+  /* Tema attivo di default: Terracotta del brand. Le ricette lo sovrascrivono con [data-recipe]. */
+  --accent: var(--mip-terracotta-600);
+  --accent-strong: var(--mip-terracotta-700);
+  --accent-soft: var(--mip-terracotta-100);
+  --accent-deep: var(--mip-impasto-950);
+  --accent-glow: var(--mip-terracotta-300);
+  --accent-on: #FFFFFF;
+}
+
+/* ===== Tema scuro: "Notte di Forno & Ardesia" — fondo ardesia scuro per far risaltare le card Crosta calde ===== */
+:root[data-theme="dark"] {
+  --mip-bg: #181D26;
+  --mip-surface: #4F382B;
+  --mip-surface-muted: #5C4335;
+  --mip-surface-sunken: #222936;
+  --mip-border: #876B59;
+  --mip-border-strong: #B8A290;
+  --mip-text: #F6F4EE;
+  --mip-text-muted: #E4DDD2;
+  --mip-text-subtle: #D8CFC2;
+  --mip-primary: #F2C265;
+  --mip-primary-hover: #F7D084;
+  --mip-primary-active: #FBE0A6;
+  --mip-on-primary: #181D26;
+  --mip-link: #F7D084;
+  --mip-link-hover: #FFE7B8;
+  --mip-secondary: #FFF3D1;
+  --mip-secondary-hover: #FFE7B8;
+  --mip-on-secondary: #181D26;
+  --mip-accent: #E5A93B;
+  --mip-on-accent: #181D26;
+  --mip-success: #B8D1AE;
+  --mip-success-bg: #34402B;
+  --mip-success-border: #6D8B5D;
+  --mip-warning: #F9C158;
+  --mip-warning-bg: #5A3F22;
+  --mip-warning-border: #AE7517;
+  --mip-error: #F7AEA6;
+  --mip-error-bg: #6B2A28;
+  --mip-error-border: #D86961;
+  --mip-info: #AEC6E2;
+  --mip-info-bg: #233C56;
+  --mip-info-border: #6C92BD;
+  --mip-focus: #AEC6E2;
+  --mip-highlight: #5A3F22;
+  --mip-glass: rgb(78 55 42 / 0.78);
+  --mip-glass-strong: rgb(74 52 40 / 0.90);
+  --mip-shadow-3: 0 20px 44px -18px rgb(8 12 20 / 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --mip-bg: #181D26;
+    --mip-surface: #4F382B;
+    --mip-surface-muted: #5C4335;
+    --mip-surface-sunken: #222936;
+    --mip-border: #876B59;
+    --mip-border-strong: #B8A290;
+    --mip-text: #F6F4EE;
+    --mip-text-muted: #E4DDD2;
+    --mip-text-subtle: #D8CFC2;
+    --mip-primary: #F2C265;
+    --mip-primary-hover: #F7D084;
+    --mip-primary-active: #FBE0A6;
+    --mip-on-primary: #181D26;
+    --mip-link: #F7D084;
+    --mip-link-hover: #FFE7B8;
+    --mip-secondary: #FFF3D1;
+    --mip-secondary-hover: #FFE7B8;
+    --mip-on-secondary: #181D26;
+    --mip-accent: #E5A93B;
+    --mip-on-accent: #181D26;
+    --mip-success: #B8D1AE;
+    --mip-success-bg: #34402B;
+    --mip-success-border: #6D8B5D;
+    --mip-warning: #F9C158;
+    --mip-warning-bg: #5A3F22;
+    --mip-warning-border: #AE7517;
+    --mip-error: #F7AEA6;
+    --mip-error-bg: #6B2A28;
+    --mip-error-border: #D86961;
+    --mip-info: #AEC6E2;
+    --mip-info-bg: #233C56;
+    --mip-info-border: #6C92BD;
+    --mip-focus: #AEC6E2;
+    --mip-highlight: #5A3F22;
+    --mip-glass: rgb(78 55 42 / 0.78);
+    --mip-glass-strong: rgb(74 52 40 / 0.90);
+    --mip-shadow-3: 0 20px 44px -18px rgb(8 12 20 / 0.55);
+  }
+}
+
+/* ===== Colori ricetta: un blocco per ricetta; applicare data-recipe al contenitore ===== */
+[data-recipe="napoletana-avpn"] { --accent: #9B1D27; --accent-strong: #800217; --accent-soft: #FFEBE9; --accent-deep: #5C2D26; --accent-on: #FFFFFF; }
+[data-recipe="pizza-contemporanea"] { --accent: #76284B; --accent-strong: #5F1638; --accent-soft: #FFEAF1; --accent-deep: #54302E; --accent-on: #FFFFFF; }
+[data-recipe="teglia-romana"] { --accent: #2B6CAB; --accent-strong: #195792; --accent-soft: #E6F2FF; --accent-deep: #3D3A3D; --accent-on: #FFFFFF; }
+[data-recipe="pinsa-romana"] { --accent: #26703C; --accent-strong: #125B2B; --accent-soft: #E2F6E5; --accent-deep: #3C3B27; --accent-on: #FFFFFF; }
+[data-recipe="tonda-romana"] { --accent: #886104; --accent-strong: #6F4F03; --accent-soft: #FDEED5; --accent-deep: #4E361C; --accent-on: #FFFFFF; }
+[data-recipe="padellino-torinese"] { --accent: #7A3901; --accent-strong: #5E2B02; --accent-soft: #FFECE1; --accent-deep: #52321D; --accent-on: #FFFFFF; }
+[data-recipe="rosticceria-siciliana"] { --accent: #904D04; --accent-strong: #743D01; --accent-soft: #FEECE0; --accent-deep: #52341D; --accent-on: #FFFFFF; }
+[data-recipe="focaccia-genovese"] { --accent: #304C00; --accent-strong: #223800; --accent-soft: #E8F6DC; --accent-deep: #44381E; --accent-on: #FFFFFF; }
+[data-recipe="focaccia-recco"] { --accent: #034B57; --accent-strong: #013740; --accent-soft: #DBF6FC; --accent-deep: #3A3831; --accent-on: #FFFFFF; }
+[data-recipe="focaccia-barese"] { --accent: #696E2D; --accent-strong: #555A1B; --accent-soft: #F0F2E0; --accent-deep: #483823; --accent-on: #FFFFFF; }
+[data-recipe="sfincione-palermitano"] { --accent: #914A8C; --accent-strong: #7A3775; --accent-soft: #FEE8FB; --accent-deep: #503136; --accent-on: #FFFFFF; }
+[data-recipe="ciabatta-italiana"] { --accent: #5B562C; --accent-strong: #48431C; --accent-soft: #F2F1E4; --accent-deep: #4B3825; --accent-on: #FFFFFF; }
+[data-recipe="pane-altamura-dop"] { --accent: #543F03; --accent-strong: #3E2E01; --accent-soft: #FCEFD2; --accent-deep: #4C351E; --accent-on: #FFFFFF; }
+[data-recipe="pane-matera-igp"] { --accent: #7E4534; --accent-strong: #673323; --accent-soft: #FEECE6; --accent-deep: #523427; --accent-on: #FFFFFF; }
+[data-recipe="pasta-sfoglia"] { --accent: #635C01; --accent-strong: #4E4801; --accent-soft: #F4F2D4; --accent-deep: #4A371C; --accent-on: #FFFFFF; }
+[data-recipe="pasta-frolla-milano"] { --accent: #856042; --accent-strong: #6F4D31; --accent-soft: #FAEEE4; --accent-deep: #4E3626; --accent-on: #FFFFFF; }
+[data-recipe="cantucci-toscani"] { --accent: #5F3C3E; --accent-strong: #4A2B2D; --accent-soft: #F9EDED; --accent-deep: #4F342B; --accent-on: #FFFFFF; }
+[data-recipe="cornetto-italiano"] { --accent: #A44933; --accent-strong: #8B3722; --accent-soft: #FEEBE7; --accent-deep: #533124; --accent-on: #FFFFFF; }
+[data-recipe="panettone-milanese"] { --accent: #732319; --accent-strong: #5B1008; --accent-soft: #FFEBE7; --accent-deep: #532F23; --accent-on: #FFFFFF; }
+
+@media (prefers-reduced-motion: reduce) { :root { --mip-dur-fast: 1ms; --mip-dur-base: 1ms; --mip-dur-slow: 1ms; --mip-dur-hero: 1ms; } }

@@ -1,0 +1,358 @@
+@import "tailwindcss";
+@import "./styles/brand-tokens.css";
+@import "./styles/brand-theme.css";
+@import "./styles/dark-palette.css";
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--mip-text);
+    background-color: var(--mip-bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--mip-bg);
+    color: var(--mip-text);
+    overflow-x: clip;
+  }
+
+  button:not(:disabled),
+  a[href],
+  summary,
+  select {
+    cursor: pointer;
+  }
+
+  .font-mono,
+  input[type="number"],
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ===== Risolve accenti ricetta tra tema chiaro, tema scuro e .keep-light ===== */
+.app-root {
+  position: relative;
+  min-height: 100vh;
+  isolation: isolate;
+  --accent-text: var(--accent-text-light, var(--accent-strong));
+  --accent-soft: var(--accent-soft-light, #FFEBE9);
+}
+
+:root[data-theme="dark"] .app-root {
+  --accent-text: var(--accent-text-dark, #F7AEA6);
+  --accent-soft: var(--accent-soft-dark, #3F2721);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .app-root {
+    --accent-text: var(--accent-text-dark, #F7AEA6);
+    --accent-soft: var(--accent-soft-dark, #3F2721);
+  }
+}
+
+:root[data-theme="dark"] .keep-light,
+:root[data-theme="dark"] .keep-light .glass,
+:root[data-theme="dark"] .keep-light .glass-strong {
+  --accent-text: var(--accent-text-light, var(--accent-strong));
+  --accent-soft: var(--accent-soft-light, #FFEBE9);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .keep-light,
+  :root:not([data-theme="light"]) .keep-light .glass,
+  :root:not([data-theme="light"]) .keep-light .glass-strong {
+    --accent-text: var(--accent-text-light, var(--accent-strong));
+    --accent-soft: var(--accent-soft-light, #FFEBE9);
+  }
+}
+
+/* ===== Sfondo atmosferico & livelli ===== */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: var(--mip-bg);
+  transition: background-color 600ms var(--mip-ease-out);
+}
+
+.backdrop-layer {
+  position: absolute;
+  inset: -40px;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transform: scale(1.06);
+  transition: opacity 900ms ease, transform 900ms ease;
+}
+
+.backdrop-layer[data-visible="true"] {
+  opacity: 0.72;
+  transform: scale(1);
+}
+
+.backdrop-veil {
+  position: absolute;
+  inset: 0;
+  transition: opacity 700ms ease;
+}
+
+.flour-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.55;
+  animation: floatBlob 26s ease-in-out infinite alternate;
+}
+
+@keyframes floatBlob {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(3vw, -2vh, 0) scale(1.06);
+  }
+  100% {
+    transform: translate3d(-2vw, 3vh, 0) scale(0.96);
+  }
+}
+
+/* ===== Superfici semantiche ===== */
+.bg-surface {
+  background-color: var(--mip-surface);
+}
+
+.bg-surface-70 {
+  background-color: color-mix(in srgb, var(--mip-surface) 70%, transparent);
+}
+
+.bg-surface-80 {
+  background-color: color-mix(in srgb, var(--mip-surface) 80%, transparent);
+}
+
+.bg-surface-90 {
+  background-color: color-mix(in srgb, var(--mip-surface) 90%, transparent);
+}
+
+.glass {
+  background: var(--mip-glass);
+  backdrop-filter: blur(var(--mip-glass-blur));
+  -webkit-backdrop-filter: blur(var(--mip-glass-blur));
+  border: 1px solid color-mix(in srgb, var(--mip-border) 62%, transparent);
+  box-shadow: var(--mip-shadow-2);
+}
+
+.glass-strong {
+  background: var(--mip-glass-strong);
+  backdrop-filter: blur(var(--mip-glass-blur));
+  -webkit-backdrop-filter: blur(var(--mip-glass-blur));
+  border: 1px solid color-mix(in srgb, var(--mip-border) 72%, transparent);
+  box-shadow: var(--mip-shadow-2);
+}
+
+.glass-dark {
+  background: rgb(28 19 15 / 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #FFFFFF;
+  border: 1px solid rgb(255 255 255 / 0.18);
+}
+
+.text-plate {
+  background: transparent;
+  color: #FFFFFF;
+  text-shadow: 0 2px 18px rgb(0 0 0 / 0.45);
+}
+
+.scrollbar-themed {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--accent) 45%, var(--mip-border)) transparent;
+}
+
+.scrollbar-themed::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.scrollbar-themed::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-themed::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--accent) 45%, var(--mip-border));
+  border-radius: 9999px;
+}
+
+.no-native-spinner {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.no-native-spinner::-webkit-inner-spin-button,
+.no-native-spinner::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.stagger > * {
+  animation: viewEnter 280ms var(--mip-ease-out) both;
+  animation-delay: calc(var(--i, 0) * 24ms);
+}
+
+/* ===== Slider su barra colorata: centraggio verticale perfetto ===== */
+.range-themed {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 26px;
+  margin: -12px 0 4px 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  z-index: 10;
+}
+
+.range-themed:focus {
+  outline: none;
+}
+
+.range-themed::-webkit-slider-runnable-track {
+  height: 26px;
+  background: transparent;
+  border: 0;
+}
+
+.range-themed::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  border: 3px solid var(--accent);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.28), 0 0 0 2px rgb(255 255 255 / 0.75);
+  transition: transform 140ms var(--mip-ease-out), box-shadow 140ms var(--mip-ease-out);
+}
+
+.range-themed:hover::-webkit-slider-thumb {
+  transform: scale(1.08);
+}
+
+.range-themed:focus-visible::-webkit-slider-thumb {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 35%, transparent), 0 2px 8px rgb(0 0 0 / 0.32);
+}
+
+.range-themed::-moz-range-track {
+  height: 26px;
+  background: transparent;
+  border: 0;
+}
+
+.range-themed::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  border: 3px solid var(--accent);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.28), 0 0 0 2px rgb(255 255 255 / 0.75);
+  transition: transform 140ms var(--mip-ease-out), box-shadow 140ms var(--mip-ease-out);
+}
+
+.range-themed:hover::-moz-range-thumb {
+  transform: scale(1.08);
+}
+
+.range-themed:focus-visible::-moz-range-thumb {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 35%, transparent), 0 2px 8px rgb(0 0 0 / 0.32);
+}
+
+/* ===== Cornici video e animazioni ===== */
+.clip-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--mip-surface-sunken);
+}
+
+.clip-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.safe-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@keyframes viewEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.view-enter {
+  animation: viewEnter 240ms var(--mip-ease-out);
+}
+
+@keyframes valuePop {
+  0% {
+    transform: scale(0.95);
+  }
+  60% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.value-pop {
+  animation: valuePop 220ms var(--mip-ease-out);
+}
+
+@keyframes kenBurns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(-1%, -1%, 0);
+  }
+}
+
+.kb {
+  animation: kenBurns 18s ease-in-out infinite alternate;
+}
+
+@keyframes pulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgb(255 255 255 / 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgb(255 255 255 / 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(255 255 255 / 0);
+  }
+}
+
+.pulse-ring {
+  animation: pulseRing 2.6s ease-out infinite;
+}

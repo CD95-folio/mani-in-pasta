@@ -1,0 +1,6 @@
+{
+  "name": "Mani in Pasta",
+  "description": "Calcolatore impasto e ricette tradizionali per pizza, focaccia, pane e grandi lievitati italiani con idratazione, prefermenti e timeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
